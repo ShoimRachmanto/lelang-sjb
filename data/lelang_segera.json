@@ -1,1394 +1,1626 @@
 [
   {
-    "pemohon": "BANK PEREKONOMIAN RAKYAT KENCANA MANDIRI",
-    "kode_lot": "SOP43C",
-    "nama_lot": "1 bidang tanah dengan total luas 111 m2 berikut bangunan di Kab. Batanghari",
-    "nilai_limit": "150150000",
-    "tanggal_lelang": "2026-11-30T11:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "ERIZMJ",
-    "nama_lot": "1 bidang tanah dengan total luas 465 m2 berikut bangunan di Kab. Ogan Komering Ulu Selatan",
-    "nilai_limit": "1000000000",
-    "tanggal_lelang": "2026-11-30T08:30:00+07:00",
+    "pemohon": "PENGADILAN NEGERI SEKAYU",
+    "kode_lot": "NFXGWX",
+    "nama_lot": "Sisa Bongkaran berupa Pagar Besi Kondisi Rusak Berat di Kab. Musi Banyuasin",
+    "nilai_limit": "2340000",
+    "tanggal_lelang": "2026-12-07T10:00:00+07:00",
     "kpknl": "KPKNL Palembang"
   },
   {
-    "pemohon": "BUKIT ASAM MEDIKA",
-    "kode_lot": "XR9XUZ",
-    "nama_lot": "MOBIL TOYOTA FORTUNER 2.4 VRZ 4X2 A/T PUTIH di Kab. Muara Enim",
-    "nilai_limit": "293500000",
-    "tanggal_lelang": "2026-11-30T11:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "KPPN BANGKO",
-    "kode_lot": "R3PKJZ",
-    "nama_lot": "1 (satu) Paket Barang Milik Negara pada KPPN Bangko berupa Inventaris, Peralatan dan Mesin sebanyak 27 unit dalam kondisi rusak berat / apa adanya di Kab. Merangin",
-    "nilai_limit": "1649505",
-    "tanggal_lelang": "2026-11-30T14:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Sarolangun",
-    "kode_lot": "YQRDJI",
-    "nama_lot": "1 bidang tanah dengan total luas 205 m2 berikut bangunan di Kab. Sarolangun",
-    "nilai_limit": "135000000",
-    "tanggal_lelang": "2026-11-30T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "XRY3JM",
-    "nama_lot": "1 bidang tanah dengan total luas 201 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "259000000",
-    "tanggal_lelang": "2026-11-30T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Jambi",
-    "kode_lot": "YDLZKP",
-    "nama_lot": "1 bidang tanah dengan total luas 486 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "450000000",
-    "tanggal_lelang": "2026-11-30T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "J49K1C",
-    "nama_lot": "1 bidang tanah dengan total luas 142 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "318000000",
-    "tanggal_lelang": "2026-11-30T11:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "Balai Monitor Spektrum Frekuensi Radio dan Infrastruktur Digital Kelas I Palembang",
-    "kode_lot": "086TLC",
-    "nama_lot": "1 Paket Inventaris Kantor di Kota Palembang",
-    "nilai_limit": "1447000",
-    "tanggal_lelang": "2026-11-30T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang Sriwijaya",
-    "kode_lot": "LTIEAN",
-    "nama_lot": "1 bidang tanah dengan total luas 314 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "850000000",
-    "tanggal_lelang": "2026-11-30T11:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang Sriwijaya",
-    "kode_lot": "0SNOBI",
-    "nama_lot": "2 bidang tanah dengan total luas 216 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "445000000",
-    "tanggal_lelang": "2026-11-30T11:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Corporate Remedial and Recovery",
-    "kode_lot": "L7GZIJ",
-    "nama_lot": "1 bidang tanah dengan total luas 25340 m2 di Kota Pangkal Pinang",
-    "nilai_limit": "3762990000",
-    "tanggal_lelang": "2026-11-30T11:00:00+07:00",
-    "kpknl": "KPKNL Pangkalpinang"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Corporate Remedial and Recovery",
-    "kode_lot": "WTAMWH",
-    "nama_lot": "4 bidang tanah dengan total luas 109908 m2 di Kota Pangkal Pinang",
-    "nilai_limit": "21761784000",
-    "tanggal_lelang": "2026-11-30T11:00:00+07:00",
-    "kpknl": "KPKNL Pangkalpinang"
-  },
-  {
-    "pemohon": "BADAN NARKOTIKA NASIONAL KOTA PANGKALPINANG",
-    "kode_lot": "RDHEH2",
-    "nama_lot": "Satu (1) paket inventaris kantor yang terdiri atas 3 (tiga) unit filing cabinet besi, 5 (lima) unit kursi besi/metal, 1 (satu) unit meja kerja besi/metal, dan 4 (empat) unit meja kerja kayu di Kota Pangkal Pinang",
-    "nilai_limit": "130000",
-    "tanggal_lelang": "2026-11-30T10:00:00+07:00",
-    "kpknl": "KPKNL Pangkalpinang"
-  },
-  {
-    "pemohon": "BPJS Ketenagakerjaan Kantor Cabang Pangkalpinang",
-    "kode_lot": "SGTFZT",
-    "nama_lot": "HONDA CITY GM2 1,5 E MT di Kota Pangkal Pinang",
-    "nilai_limit": "97500000",
-    "tanggal_lelang": "2026-11-30T11:00:00+07:00",
-    "kpknl": "KPKNL Pangkalpinang"
-  },
-  {
-    "pemohon": "BPJS Ketenagakerjaan Kantor Cabang Pangkalpinang",
-    "kode_lot": "MXBR0V",
-    "nama_lot": "NISSAN GRAND LIVINA SV di Kota Pangkal Pinang",
-    "nilai_limit": "73400000",
-    "tanggal_lelang": "2026-11-30T11:00:00+07:00",
-    "kpknl": "KPKNL Pangkalpinang"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "OGLKOS",
-    "nama_lot": "1 bidang tanah dengan total luas 290 m2 berikut bangunan di Kab. Muaro Jambi",
-    "nilai_limit": "330340000",
-    "tanggal_lelang": "2026-12-01T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "YKID10",
-    "nama_lot": "1 bidang tanah dengan total luas 1100 m2 di Kab. Muaro Jambi",
-    "nilai_limit": "126500000",
-    "tanggal_lelang": "2026-12-01T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Bangko",
-    "kode_lot": "GCTH8M",
-    "nama_lot": "1 bidang tanah dengan total luas 708 m2 berikut bangunan di Kab. Merangin",
-    "nilai_limit": "400000000",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Enterprise & Commercial Remedial and Recovery 03",
-    "kode_lot": "CRUWYM",
-    "nama_lot": "1 bidang tanah dengan total luas 648 m2 di Kab. Tanjung Jabung Barat",
-    "nilai_limit": "71080000",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Enterprise & Commercial Remedial and Recovery 03",
-    "kode_lot": "MEVSHI",
-    "nama_lot": "1 bidang tanah dengan total luas 26062 m2 berikut bangunan di Kab. Tanjung Jabung Barat",
-    "nilai_limit": "396080000",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Enterprise & Commercial Remedial and Recovery 03",
-    "kode_lot": "4THXVX",
-    "nama_lot": "1 bidang tanah dengan total luas 202 m2 berikut bangunan di Kab. Tanjung Jabung Barat",
-    "nilai_limit": "232920000",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Enterprise & Commercial Remedial and Recovery 03",
-    "kode_lot": "8PYRMF",
-    "nama_lot": "1 bidang tanah dengan total luas 202 m2 berikut bangunan di Kab. Tanjung Jabung Barat",
-    "nilai_limit": "232920000",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Bangko",
-    "kode_lot": "TTUV9E",
-    "nama_lot": "1 bidang tanah dengan total luas 397 m2 berikut bangunan di Kab. Merangin",
-    "nilai_limit": "400000000",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Enterprise & Commercial Remedial and Recovery 03",
-    "kode_lot": "EXR5GQ",
-    "nama_lot": "1 bidang tanah dengan total luas 54 m2 berikut bangunan di Kab. Tanjung Jabung Barat",
-    "nilai_limit": "125720000",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Enterprise & Commercial Remedial and Recovery 03",
-    "kode_lot": "J4O7XT",
-    "nama_lot": "2 bidang tanah dengan total luas 25020 m2 berikut bangunan di Kab. Tanjung Jabung Timur",
-    "nilai_limit": "372876000",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Enterprise & Commercial Remedial and Recovery 03",
-    "kode_lot": "GJOMQY",
-    "nama_lot": "1 bidang tanah dengan total luas 3665 m2 di Kab. Tanjung Jabung Barat",
-    "nilai_limit": "109760000",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang Sriwijaya",
-    "kode_lot": "BX2TUM",
-    "nama_lot": "1 bidang tanah dengan total luas 130 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "295000000",
-    "tanggal_lelang": "2026-12-01T08:30:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "SI50OZ",
-    "nama_lot": "1 bidang tanah dengan total luas 145 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "299000000",
-    "tanggal_lelang": "2026-12-01T08:30:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "OCS6IL",
-    "nama_lot": "1 bidang tanah dengan total luas 149 m2 di Kota Palembang",
-    "nilai_limit": "84000000",
-    "tanggal_lelang": "2026-12-01T08:30:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang A. Rivai",
-    "kode_lot": "5ONSZM",
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY PALEMBANG",
+    "kode_lot": "JXGMZN",
     "nama_lot": "1 bidang tanah dengan total luas 96 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "280800000",
-    "tanggal_lelang": "2026-12-01T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang Sriwijaya",
-    "kode_lot": "3JGFQH",
-    "nama_lot": "1 bidang tanah dengan total luas 132 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "750000000",
-    "tanggal_lelang": "2026-12-01T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang A. Rivai",
-    "kode_lot": "2D5EQV",
-    "nama_lot": "1 bidang tanah dengan total luas 119 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "855600000",
-    "tanggal_lelang": "2026-12-01T09:00:00+07:00",
+    "nilai_limit": "196200000",
+    "tanggal_lelang": "2026-12-08T08:00:00+07:00",
     "kpknl": "KPKNL Palembang"
   },
   {
     "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "AED2JJ",
-    "nama_lot": "1 bidang tanah dengan total luas 153 m2 berikut bangunan di Kab. Banyuasin",
-    "nilai_limit": "319420000",
-    "tanggal_lelang": "2026-12-01T09:00:00+07:00",
+    "kode_lot": "Y1MEOU",
+    "nama_lot": "1 bidang tanah dengan total luas 84 m2 berikut bangunan di Kab. Banyuasin",
+    "nilai_limit": "73400000",
+    "tanggal_lelang": "2026-12-08T08:30:00+07:00",
     "kpknl": "KPKNL Palembang"
   },
   {
     "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "IRYE4P",
-    "nama_lot": "1 bidang tanah dengan total luas 123 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "182120000",
-    "tanggal_lelang": "2026-12-01T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "VAOQEK",
-    "nama_lot": "1 bidang tanah dengan total luas 148 m2 berikut bangunan di Kota Prabumulih",
-    "nilai_limit": "140000000",
-    "tanggal_lelang": "2026-12-01T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "KTZMVP",
-    "nama_lot": "1 bidang tanah dengan total luas 105 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "446000000",
-    "tanggal_lelang": "2026-12-01T09:30:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "EZ9XL1",
-    "nama_lot": "1 bidang tanah dengan total luas 108 m2 berikut bangunan di Kab. Ogan Komering Ulu Timur",
-    "nilai_limit": "434400000",
-    "tanggal_lelang": "2026-12-01T09:30:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "QIHNLZ",
-    "nama_lot": "1 bidang tanah dengan total luas 266 m2 berikut bangunan di Kab. Ogan Komering Ulu",
-    "nilai_limit": "438000000",
-    "tanggal_lelang": "2026-12-01T09:30:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "GPRJCZ",
-    "nama_lot": "1 bidang tanah dengan total luas 90 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "384000000",
-    "tanggal_lelang": "2026-12-01T09:30:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "ZGHTLA",
-    "nama_lot": "1 bidang tanah dengan total luas 270 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "2610000000",
-    "tanggal_lelang": "2026-12-01T09:45:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "SCY82Z",
-    "nama_lot": "1 bidang tanah dengan total luas 98 m2 berikut bangunan di Kab. Banyuasin",
-    "nilai_limit": "163000000",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY PALEMBANG",
-    "kode_lot": "3DHF7C",
-    "nama_lot": "1 bidang tanah dengan total luas 108 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "220590000",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY PALEMBANG",
-    "kode_lot": "BSHFJB",
-    "nama_lot": "2 bidang tanah dengan total luas 97 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "244400000",
-    "tanggal_lelang": "2026-12-01T10:30:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY PALEMBANG",
-    "kode_lot": "SVKWFP",
-    "nama_lot": "1 bidang tanah dengan total luas 148 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "336200000",
-    "tanggal_lelang": "2026-12-01T10:30:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "IYDF1H",
-    "nama_lot": "1 bidang tanah dengan total luas 385 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "2500000000",
-    "tanggal_lelang": "2026-12-01T10:45:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "KNZ4SP",
-    "nama_lot": "1 bidang tanah dengan total luas 112 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "219000000",
-    "tanggal_lelang": "2026-12-01T11:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "ZP1UF0",
-    "nama_lot": "1 bidang tanah dengan total luas 142 m2 berikut bangunan di Kab. Muara Enim",
-    "nilai_limit": "492800000",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "NLGRUV",
-    "nama_lot": "1 bidang tanah dengan total luas 150 m2 berikut bangunan di Kota Lubuk Linggau",
-    "nilai_limit": "93700000",
-    "tanggal_lelang": "2026-12-01T10:05:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "BLUIWK",
-    "nama_lot": "1 bidang tanah dengan total luas 149 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "104900000",
-    "tanggal_lelang": "2026-12-01T10:10:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "OVFRQD",
-    "nama_lot": "1 bidang tanah dengan total luas 360 m2 berikut bangunan di Kab. Muara Enim",
-    "nilai_limit": "247000000",
-    "tanggal_lelang": "2026-12-01T10:15:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "GVQS9A",
-    "nama_lot": "1 bidang tanah dengan total luas 108 m2 berikut bangunan di Kota Lubuk Linggau",
-    "nilai_limit": "120200000",
-    "tanggal_lelang": "2026-12-01T10:20:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Lahat",
-    "kode_lot": "R1YAZI",
-    "nama_lot": "1 bidang tanah dengan total luas 110 m2 berikut bangunan di Kab. Lahat",
-    "nilai_limit": "150000000",
-    "tanggal_lelang": "2026-12-01T13:30:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Lubuk Linggau",
-    "kode_lot": "DOEDGI",
-    "nama_lot": "Rumah dengan total luas 256 m2 di Kota Lubuk Linggau",
-    "nilai_limit": "220000000",
-    "tanggal_lelang": "2026-12-01T14:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "MHNJCV",
-    "nama_lot": "1 bidang tanah dengan total luas 144 m2 berikut bangunan di Kab. Banyuasin",
-    "nilai_limit": "254270000",
-    "tanggal_lelang": "2026-12-01T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Jambi",
-    "kode_lot": "IOUG1P",
-    "nama_lot": "1 bidang tanah dengan total luas 135 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "250000000",
-    "tanggal_lelang": "2026-12-01T11:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Jambi",
-    "kode_lot": "XLYE75",
-    "nama_lot": "1 bidang tanah dengan total luas 195 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "300000000",
-    "tanggal_lelang": "2026-12-01T11:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Jambi",
-    "kode_lot": "AGNPTD",
-    "nama_lot": "1 bidang tanah dengan total luas 134 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "600000000",
-    "tanggal_lelang": "2026-12-01T11:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "KANWIL KEMENAG PROV. SUMSEL - BIMAS HINDU",
-    "kode_lot": "9C8LEV",
-    "nama_lot": "1 (Satu) Paket Barang Inventaris Kantor Kondisi rusak berat di Kota Palembang",
-    "nilai_limit": "300000",
-    "tanggal_lelang": "2026-12-01T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "KPP PRATAMA PALEMBANG ILIR BARAT",
-    "kode_lot": "DRBOJT",
-    "nama_lot": "Satu paket Peralatan dan Mesin Kondisi rusak berat di Kota Palembang",
-    "nilai_limit": "1752027",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "JAARDR",
-    "nama_lot": "1 bidang tanah dengan total luas 122 m2 berikut bangunan di Kab. Banyuasin",
-    "nilai_limit": "360000000",
-    "tanggal_lelang": "2026-12-01T11:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Muara Enim",
-    "kode_lot": "KASQ06",
-    "nama_lot": "1 bidang tanah dengan total luas 322 m2 berikut bangunan di Kab. Lahat",
-    "nilai_limit": "232000000",
-    "tanggal_lelang": "2026-12-01T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
-    "kode_lot": "EIVTSL",
-    "nama_lot": "1 bidang tanah dengan total luas 96 m2 berikut bangunan di Kota Lubuk Linggau",
-    "nilai_limit": "112200000",
-    "tanggal_lelang": "2026-12-01T10:30:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
-    "kode_lot": "NJ74IH",
-    "nama_lot": "1 bidang tanah dengan total luas 98 m2 berikut bangunan di Kota Lubuk Linggau",
-    "nilai_limit": "114650000",
-    "tanggal_lelang": "2026-12-01T11:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
-    "kode_lot": "I3WGC4",
-    "nama_lot": "1 bidang tanah dengan total luas 98 m2 berikut bangunan di Kota Lubuk Linggau",
-    "nilai_limit": "112700000",
-    "tanggal_lelang": "2026-12-01T11:30:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Muara Enim",
-    "kode_lot": "8PYB0M",
-    "nama_lot": "1 bidang tanah dengan total luas 120 m2 di Kab. Muara Enim",
-    "nilai_limit": "67000000",
-    "tanggal_lelang": "2026-12-01T14:15:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Corporate Remedial and Recovery",
-    "kode_lot": "POMR8X",
-    "nama_lot": "1 bidang tanah dengan total luas 1554 m2 di Kab. Bangka Tengah",
-    "nilai_limit": "240559000",
-    "tanggal_lelang": "2026-12-01T11:00:00+07:00",
-    "kpknl": "KPKNL Pangkalpinang"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Corporate Remedial and Recovery",
-    "kode_lot": "3WU1A0",
-    "nama_lot": "1 bidang tanah dengan total luas 240 m2 di Kab. Bangka Tengah",
-    "nilai_limit": "26892000",
-    "tanggal_lelang": "2026-12-01T11:00:00+07:00",
-    "kpknl": "KPKNL Pangkalpinang"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Corporate Remedial and Recovery",
-    "kode_lot": "BPWYVR",
-    "nama_lot": "1 bidang tanah dengan total luas 393 m2 di Kab. Bangka Tengah",
-    "nilai_limit": "49164000",
-    "tanggal_lelang": "2026-12-01T11:00:00+07:00",
-    "kpknl": "KPKNL Pangkalpinang"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Corporate Remedial and Recovery",
-    "kode_lot": "ECRNVT",
-    "nama_lot": "1 bidang tanah dengan total luas 13216 m2 berikut bangunan di Kab. Bangka Tengah",
-    "nilai_limit": "1837448000",
-    "tanggal_lelang": "2026-12-01T11:00:00+07:00",
-    "kpknl": "KPKNL Pangkalpinang"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Corporate Remedial and Recovery",
-    "kode_lot": "GRJ8KI",
-    "nama_lot": "1 bidang tanah dengan total luas 391 m2 berikut bangunan di Kab. Bangka Tengah",
-    "nilai_limit": "2416100000",
-    "tanggal_lelang": "2026-12-01T11:00:00+07:00",
-    "kpknl": "KPKNL Pangkalpinang"
-  },
-  {
-    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Corporate Remedial and Recovery",
-    "kode_lot": "KYBSLM",
-    "nama_lot": "1 bidang tanah dengan total luas 384 m2 berikut bangunan di Kab. Bangka",
-    "nilai_limit": "226889000",
-    "tanggal_lelang": "2026-12-01T11:00:00+07:00",
-    "kpknl": "KPKNL Pangkalpinang"
-  },
-  {
-    "pemohon": "Politeknik Manufaktur Negeri Bangka Belitung",
-    "kode_lot": "UPBCIT",
-    "nama_lot": "1 (satu) paket inventaris kantor dalam kondisi rusak berat yang terdiri dari: dispenser, tempat sampah, meja gambar, road barrier external, panel fiber panjat dinding, dan lain-lain. di Kab. Bangka",
-    "nilai_limit": "4779450",
-    "tanggal_lelang": "2026-12-01T14:00:00+07:00",
-    "kpknl": "KPKNL Pangkalpinang"
-  },
-  {
-    "pemohon": "Politeknik Manufaktur Negeri Bangka Belitung",
-    "kode_lot": "BOSJCH",
-    "nama_lot": "Barang Milik Negara berupa sisa material bongkaran atas bangunan Wall Climbing berbahan logam dan non logam dalam kondisi rusak berat. di Kab. Bangka",
-    "nilai_limit": "7510000",
-    "tanggal_lelang": "2026-12-01T14:00:00+07:00",
-    "kpknl": "KPKNL Pangkalpinang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Jambi",
-    "kode_lot": "8WSGVU",
-    "nama_lot": "1 bidang tanah dengan total luas 150 m2 berikut bangunan di Kab. Muaro Jambi",
-    "nilai_limit": "200000000",
-    "tanggal_lelang": "2026-12-02T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Jambi",
-    "kode_lot": "EDUTQG",
-    "nama_lot": "1 bidang tanah dengan total luas 167 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "200000000",
-    "tanggal_lelang": "2026-12-02T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "WLH4ZF",
-    "nama_lot": "1 bidang tanah dengan total luas 224 m2 berikut bangunan di Kab. Bungo",
-    "nilai_limit": "210900000",
-    "tanggal_lelang": "2026-12-02T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "OUQRSY",
-    "nama_lot": "1 bidang tanah dengan total luas 384 m2 berikut bangunan di Kab. Bungo",
-    "nilai_limit": "392000000",
-    "tanggal_lelang": "2026-12-02T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "Y8WZK0",
-    "nama_lot": "1 bidang tanah dengan total luas 835 m2 berikut bangunan di Kab. Merangin",
-    "nilai_limit": "376500000",
-    "tanggal_lelang": "2026-12-02T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "OUGQPF",
-    "nama_lot": "1 bidang tanah dengan total luas 990 m2 berikut bangunan di Kab. Merangin",
-    "nilai_limit": "180200000",
-    "tanggal_lelang": "2026-12-02T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "NVTG0F",
-    "nama_lot": "1 bidang tanah dengan total luas 2832 m2 berikut bangunan di Kab. Merangin",
-    "nilai_limit": "214300000",
-    "tanggal_lelang": "2026-12-02T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "IGTJ9A",
-    "nama_lot": "1 bidang tanah dengan total luas 135 m2 berikut bangunan di Kab. Muaro Jambi",
-    "nilai_limit": "413000000",
-    "tanggal_lelang": "2026-12-02T11:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "Z0JO4U",
-    "nama_lot": "1 bidang tanah dengan total luas 105 m2 berikut bangunan di Kab. Muaro Jambi",
-    "nilai_limit": "258000000",
-    "tanggal_lelang": "2026-12-02T14:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "SUCWGM",
-    "nama_lot": "1 bidang tanah dengan total luas 117 m2 berikut bangunan di Kab. Sarolangun",
-    "nilai_limit": "761000000",
-    "tanggal_lelang": "2026-12-02T16:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Kayu Agung",
-    "kode_lot": "BMQLD4",
-    "nama_lot": "1 bidang tanah dengan total luas 1001 m2 berikut bangunan di Kab. Ogan Ilir",
-    "nilai_limit": "300000000",
-    "tanggal_lelang": "2026-12-02T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "BANK MUAMALAT INDONESIA",
-    "kode_lot": "C1Z5ZE",
-    "nama_lot": "1 bidang tanah dengan total luas 308 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "1496500000",
-    "tanggal_lelang": "2026-12-02T09:00:00+07:00",
+    "kode_lot": "6WGHSU",
+    "nama_lot": "1 bidang tanah dengan total luas 78 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "238480000",
+    "tanggal_lelang": "2026-12-08T09:00:00+07:00",
     "kpknl": "KPKNL Palembang"
   },
   {
     "pemohon": "PT. Bank Panin Tbk. KCU Palembang",
-    "kode_lot": "BI1GVK",
-    "nama_lot": "1 bidang tanah dengan total luas 127 m2 berikut bangunan di Kota Prabumulih",
-    "nilai_limit": "450000000",
-    "tanggal_lelang": "2026-12-02T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "E9J5RQ",
-    "nama_lot": "1 bidang tanah dengan total luas 17420 m2 di Kab. Banyuasin",
-    "nilai_limit": "110000000",
-    "tanggal_lelang": "2026-12-02T09:30:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank KB Indonesia Tbk. Bulk Auction Department",
-    "kode_lot": "S1RZ8I",
-    "nama_lot": "3 bidang tanah dengan total luas 1267 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "5751500000",
-    "tanggal_lelang": "2026-12-02T09:45:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "Z3KLR9",
-    "nama_lot": "1 bidang tanah dengan total luas 282 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "164800000",
-    "tanggal_lelang": "2026-12-02T09:45:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Permata, Tbk. Collection Region 9 (Palembang)",
-    "kode_lot": "38OCQR",
-    "nama_lot": "1 bidang tanah dengan total luas 139 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "1148709250",
-    "tanggal_lelang": "2026-12-02T10:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "OKE ASSET INDONESIA",
-    "kode_lot": "GEKPBM",
-    "nama_lot": "1 bidang tanah dengan total luas 400 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "2587500000",
-    "tanggal_lelang": "2026-12-02T10:45:00+07:00",
+    "kode_lot": "RQJZ4U",
+    "nama_lot": "1 bidang tanah dengan total luas 359 m2 berikut bangunan di Kota Prabumulih",
+    "nilai_limit": "215172000",
+    "tanggal_lelang": "2026-12-08T09:00:00+07:00",
     "kpknl": "KPKNL Palembang"
   },
   {
     "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "OB3L7Q",
-    "nama_lot": "1 bidang tanah dengan total luas 550 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "3741210000",
-    "tanggal_lelang": "2026-12-02T11:45:00+07:00",
+    "kode_lot": "QRFGJA",
+    "nama_lot": "1 bidang tanah dengan total luas 91 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "108190000",
+    "tanggal_lelang": "2026-12-08T09:00:00+07:00",
     "kpknl": "KPKNL Palembang"
   },
   {
-    "pemohon": "PT PERMODALAN NASIONAL MADANI (PERSERO) Cabang Palembang",
-    "kode_lot": "1SMPPN",
-    "nama_lot": "1 bidang tanah dengan total luas 96 m2 berikut bangunan di Kab. Lahat",
-    "nilai_limit": "56000000",
-    "tanggal_lelang": "2026-12-02T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "KPU KOTA LUBUKLINGGAU",
-    "kode_lot": "GYGNUF",
-    "nama_lot": "Nissan Grand Livina XV M/T di Kota Lubuk Linggau",
-    "nilai_limit": "24868000",
-    "tanggal_lelang": "2026-12-02T14:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "KPU KOTA LUBUKLINGGAU",
-    "kode_lot": "B9RQX8",
-    "nama_lot": "Nissan Grand Livina XV M/T di Kota Lubuk Linggau",
-    "nilai_limit": "29012000",
-    "tanggal_lelang": "2026-12-02T14:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "KPU KOTA LUBUKLINGGAU",
-    "kode_lot": "ITVW4C",
-    "nama_lot": "Toyota Kijang KF80 di Kota Lubuk Linggau",
-    "nilai_limit": "15345000",
-    "tanggal_lelang": "2026-12-02T14:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "BPR Universal Cabang Jambi",
-    "kode_lot": "ZGVF2D",
-    "nama_lot": "1 bidang tanah dengan total luas 135 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "551250000",
-    "tanggal_lelang": "2026-12-02T11:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "BPR Universal Cabang Jambi",
-    "kode_lot": "AJFCEP",
-    "nama_lot": "1 bidang tanah dengan total luas 110 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "941500000",
-    "tanggal_lelang": "2026-12-02T11:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "KEJAKSAAN TINGGI SUMATERA SELATAN",
-    "kode_lot": "J6PQWY",
-    "nama_lot": "Scrap/Besi Tua Eks Kendaraan Bermotor tanpa bukti kepemilikan. di Kota Palembang",
-    "nilai_limit": "241000",
-    "tanggal_lelang": "2026-12-02T08:00:00+07:00",
+    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Baturaja",
+    "kode_lot": "JGJMDH",
+    "nama_lot": "1 bidang tanah dengan total luas 882 m2 di Kab. Ogan Komering Ulu",
+    "nilai_limit": "100000000",
+    "tanggal_lelang": "2026-12-08T09:30:00+07:00",
     "kpknl": "KPKNL Palembang"
   },
   {
-    "pemohon": "KEJAKSAAN TINGGI SUMATERA SELATAN",
-    "kode_lot": "JEPXVN",
-    "nama_lot": "1 Paket Bongkaran Bangunan Gedung Kantor dengan kondisi Rusak Berat di Kota Palembang",
-    "nilai_limit": "22364000",
-    "tanggal_lelang": "2026-12-02T08:00:00+07:00",
+    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
+    "kode_lot": "5YP1RT",
+    "nama_lot": "1 bidang tanah dengan total luas 84 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "84868000",
+    "tanggal_lelang": "2026-12-08T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Prabumulih",
+    "kode_lot": "YJV67P",
+    "nama_lot": "1 bidang tanah dengan total luas 136 m2 berikut bangunan di Kota Prabumulih",
+    "nilai_limit": "150000000",
+    "tanggal_lelang": "2026-12-08T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Panin Tbk. KCU Palembang",
+    "kode_lot": "RJQEX5",
+    "nama_lot": "1 bidang tanah dengan total luas 155 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "416100000",
+    "tanggal_lelang": "2026-12-08T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Prabumulih",
+    "kode_lot": "UGTLB1",
+    "nama_lot": "1 bidang tanah dengan total luas 319 m2 berikut bangunan di Kota Prabumulih",
+    "nilai_limit": "204350000",
+    "tanggal_lelang": "2026-12-08T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Prabumulih",
+    "kode_lot": "UYHXOQ",
+    "nama_lot": "1 bidang tanah dengan total luas 160 m2 berikut bangunan di Kota Prabumulih",
+    "nilai_limit": "225000000",
+    "tanggal_lelang": "2026-12-08T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Panin Tbk. KCU Palembang",
+    "kode_lot": "UT9NWI",
+    "nama_lot": "1 bidang tanah dengan total luas 4000 m2 berikut bangunan di Kab. Musi Banyuasin",
+    "nilai_limit": "1544000000",
+    "tanggal_lelang": "2026-12-08T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang A. Rivai",
+    "kode_lot": "ETNWX1",
+    "nama_lot": "1 bidang tanah dengan total luas 96 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "920000000",
+    "tanggal_lelang": "2026-12-08T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang A. Rivai",
+    "kode_lot": "BEU3YT",
+    "nama_lot": "1 bidang tanah dengan total luas 96 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "920000000",
+    "tanggal_lelang": "2026-12-08T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT Bank Tabungan Negara (Persero) Tbk - Kantor Wilayah Sumatera 2",
+    "kode_lot": "FQLGH3",
+    "nama_lot": "1 bidang tanah dengan total luas 90 m2 berikut bangunan di Kab. Banyuasin",
+    "nilai_limit": "110660000",
+    "tanggal_lelang": "2026-12-08T10:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT Bank Tabungan Negara (Persero) Tbk - Kantor Wilayah Sumatera 2",
+    "kode_lot": "45FVHM",
+    "nama_lot": "1 bidang tanah dengan total luas 90 m2 berikut bangunan di Kab. Banyuasin",
+    "nilai_limit": "111280000",
+    "tanggal_lelang": "2026-12-08T10:30:00+07:00",
     "kpknl": "KPKNL Palembang"
   },
   {
     "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "WF1OKD",
-    "nama_lot": "2 bidang tanah dengan total luas 77 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "985000000",
-    "tanggal_lelang": "2026-12-02T13:30:00+07:00",
+    "kode_lot": "YIZ5IQ",
+    "nama_lot": "1 bidang tanah dengan total luas 106 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "277000000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
     "kpknl": "KPKNL Palembang"
   },
   {
-    "pemohon": "BALAI PEMASYARAKATAN KELAS II LAHAT",
-    "kode_lot": "PRZJAJ",
-    "nama_lot": "1 (Satu) Paket Peralatan Inventaris Kantor Kondisi Rusak Berat Berupa Lemari, AC , Printer, Laptop, PC, Kursi Kondisi Rusak Berat di Kab. Lahat",
-    "nilai_limit": "238200",
-    "tanggal_lelang": "2026-12-02T10:00:00+07:00",
+    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
+    "kode_lot": "U9PED2",
+    "nama_lot": "1 bidang tanah dengan total luas 231 m2 berikut bangunan di Kab. Muara Enim",
+    "nilai_limit": "151000000",
+    "tanggal_lelang": "2026-12-08T10:00:00+07:00",
     "kpknl": "KPKNL Lahat"
   },
   {
-    "pemohon": "KPPN LAHAT",
-    "kode_lot": "CWYJNG",
-    "nama_lot": "1 (satu) paket Bongkaran Meja HPL Kubikal dan Bongkaran Plang Nama di Kab. Lahat",
-    "nilai_limit": "300000",
-    "tanggal_lelang": "2026-12-02T10:30:00+07:00",
+    "pemohon": "KEJAKSAAN NEGERI OGAN ILIR",
+    "kode_lot": "BWFXYR",
+    "nama_lot": "1 bidang tanah dengan total luas 681 m2 berikut bangunan di Kab. Muara Enim",
+    "nilai_limit": "238983000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
     "kpknl": "KPKNL Lahat"
   },
   {
-    "pemohon": "STASIUN METEOROLOGI DEPATI AMIR",
-    "kode_lot": "VLU74B",
-    "nama_lot": "1 (satu) paket Peralatan dan Mesin yang terdiri dari Stationary Generating Set, Stationary Water Pump, Tool Kit Set, Sunshine Recorder, dan lain-lain, dalam kondisi rusak berat  Alamat : Komplek BMKG Jalan Bandar Udara Lama Depati Amir Pangkalpinang di Kab. Bangka Tengah",
-    "nilai_limit": "1113000",
-    "tanggal_lelang": "2026-12-02T14:00:00+07:00",
+    "pemohon": "KEJAKSAAN NEGERI OGAN ILIR",
+    "kode_lot": "EB35UY",
+    "nama_lot": "1 bidang tanah dengan total luas 1391 m2 berikut bangunan di Kab. Muara Enim",
+    "nilai_limit": "299836000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "KEJAKSAAN NEGERI OGAN ILIR",
+    "kode_lot": "1SRFSB",
+    "nama_lot": "1 bidang tanah dengan total luas 257 m2 berikut bangunan di Kab. Muara Enim",
+    "nilai_limit": "106689000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "KEJAKSAAN NEGERI OGAN ILIR",
+    "kode_lot": "KOJCYS",
+    "nama_lot": "1 bidang tanah dengan total luas 12780 m2 di Kab. Muara Enim",
+    "nilai_limit": "199215000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "KEJAKSAAN NEGERI OGAN ILIR",
+    "kode_lot": "TH8RWF",
+    "nama_lot": "1 bidang tanah dengan total luas 906 m2 di Kab. Muara Enim",
+    "nilai_limit": "154202000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "KEJAKSAAN NEGERI OGAN ILIR",
+    "kode_lot": "N3MCWT",
+    "nama_lot": "1 bidang tanah dengan total luas 1221 m2 di Kab. Muara Enim",
+    "nilai_limit": "129089000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "KEJAKSAAN NEGERI OGAN ILIR",
+    "kode_lot": "B40IMN",
+    "nama_lot": "1 bidang tanah dengan total luas 376 m2 berikut bangunan di Kab. Muara Enim",
+    "nilai_limit": "1530658000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "KEJAKSAAN NEGERI OGAN ILIR",
+    "kode_lot": "P5M1VS",
+    "nama_lot": "1 bidang tanah dengan total luas 1059 m2 di Kab. Muara Enim",
+    "nilai_limit": "115099000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "KEJAKSAAN NEGERI OGAN ILIR",
+    "kode_lot": "HHUAYM",
+    "nama_lot": "1 bidang tanah dengan total luas 1272 m2 di Kab. Muara Enim",
+    "nilai_limit": "134481000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "WSGV14",
+    "nama_lot": "1 bidang tanah dengan total luas 112 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "156600000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "KEJAKSAAN NEGERI OGAN ILIR",
+    "kode_lot": "SKGPHO",
+    "nama_lot": "1 bidang tanah dengan total luas 1013 m2 di Kab. Muara Enim",
+    "nilai_limit": "172414000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "BWHYPN",
+    "nama_lot": "1 bidang tanah dengan total luas 98 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "172700000",
+    "tanggal_lelang": "2026-12-08T11:05:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "RTHJZA",
+    "nama_lot": "1 bidang tanah dengan total luas 95 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "135800000",
+    "tanggal_lelang": "2026-12-08T11:10:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT Bank Tabungan Negara (Persero) Tbk - Kantor Wilayah Sumatera 2",
+    "kode_lot": "TPAY3H",
+    "nama_lot": "1 bidang tanah dengan total luas 75 m2 berikut bangunan di Kota Pangkal Pinang",
+    "nilai_limit": "150000000",
+    "tanggal_lelang": "2026-12-08T10:00:00+07:00",
     "kpknl": "KPKNL Pangkalpinang"
   },
   {
-    "pemohon": "PT Bank Sinarmas Kantor Cabang Jambi",
-    "kode_lot": "BVRB5H",
-    "nama_lot": "1 bidang tanah dengan total luas 313 m2 berikut bangunan di Kab. Muaro Jambi",
-    "nilai_limit": "352425000",
-    "tanggal_lelang": "2026-12-03T09:00:00+07:00",
+    "pemohon": "PT Bank Tabungan Negara (Persero) Tbk - Kantor Wilayah Sumatera 2",
+    "kode_lot": "WFCZPD",
+    "nama_lot": "1 bidang tanah dengan total luas 105 m2 berikut bangunan di Kota Pangkal Pinang",
+    "nilai_limit": "177975000",
+    "tanggal_lelang": "2026-12-08T10:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PT Bank Tabungan Negara (Persero), Tbk - Regional Commercial ",
+    "kode_lot": "DLUOHE",
+    "nama_lot": "1 bidang tanah dengan total luas 45357 m2 di Kab. Bangka Selatan",
+    "nilai_limit": "6350000000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PT Bank Tabungan Negara (Persero), Tbk - Regional Commercial ",
+    "kode_lot": "XGE7NB",
+    "nama_lot": "1 bidang tanah dengan total luas 558 m2 di Kota Pangkal Pinang",
+    "nilai_limit": "83700000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PT Bank Tabungan Negara (Persero), Tbk - Regional Commercial ",
+    "kode_lot": "IO6PYM",
+    "nama_lot": "1 bidang tanah dengan total luas 540 m2 berikut bangunan di Kab. Bangka",
+    "nilai_limit": "139070000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PT Bank Tabungan Negara (Persero), Tbk - Regional Commercial ",
+    "kode_lot": "DTUDSO",
+    "nama_lot": "1 bidang tanah dengan total luas 558 m2 di Kota Pangkal Pinang",
+    "nilai_limit": "83700000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PT Bank Tabungan Negara (Persero), Tbk - Regional Commercial ",
+    "kode_lot": "E6TABW",
+    "nama_lot": "1 bidang tanah dengan total luas 187 m2 berikut bangunan di Kota Pangkal Pinang",
+    "nilai_limit": "156700000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PT Bank Tabungan Negara (Persero), Tbk - Regional Commercial ",
+    "kode_lot": "KO7K9I",
+    "nama_lot": "1 bidang tanah dengan total luas 98 m2 berikut bangunan di Kota Pangkal Pinang",
+    "nilai_limit": "96980000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PT Bank Tabungan Negara (Persero), Tbk - Regional Commercial ",
+    "kode_lot": "5OWJBK",
+    "nama_lot": "1 bidang tanah dengan total luas 176 m2 di Kota Pangkal Pinang",
+    "nilai_limit": "116200000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PT Bank Tabungan Negara (Persero), Tbk - Regional Commercial ",
+    "kode_lot": "OPJ5MQ",
+    "nama_lot": "1 bidang tanah dengan total luas 110 m2 berikut bangunan di Kota Pangkal Pinang",
+    "nilai_limit": "150540000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "Tim Kurator PT Hexa Prima Energy (dalam Pailit)",
+    "kode_lot": "NR6MY2",
+    "nama_lot": "1 bidang tanah dengan total luas 5743 m2 di Kab. Belitung",
+    "nilai_limit": "1850000000",
+    "tanggal_lelang": "2026-12-08T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Enterprise & Commercial Remedial and Recovery 10",
+    "kode_lot": "CL9T6J",
+    "nama_lot": "1 bidang tanah dengan total luas 15264 m2 di Kota Prabumulih",
+    "nilai_limit": "1785000000",
+    "tanggal_lelang": "2026-12-08T09:45:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Enterprise & Commercial Remedial and Recovery 10",
+    "kode_lot": "UM3YAT",
+    "nama_lot": "1 bidang tanah dengan total luas 16292 m2 di Kota Prabumulih",
+    "nilai_limit": "1850000000",
+    "tanggal_lelang": "2026-12-08T09:45:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "BANK OCBC NISP",
+    "kode_lot": "HH0FU8",
+    "nama_lot": "1 bidang tanah dengan total luas 87 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "410000000",
+    "tanggal_lelang": "2026-12-08T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT Bank Negara Indonesia (Persero) Tbk. Divisi Enterprise & Commercial Remedial and Recovery 15",
+    "kode_lot": "MO5KOB",
+    "nama_lot": "1 bidang tanah dengan total luas 47474 m2 di Kota Palembang",
+    "nilai_limit": "26339000000",
+    "tanggal_lelang": "2026-12-08T10:45:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
+    "kode_lot": "NDYH07",
+    "nama_lot": "1 bidang tanah dengan total luas 84 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "371000000",
+    "tanggal_lelang": "2026-12-08T11:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT PLN INDONESIA POWER UNIT BISNIS PEMBANGKITAN KERAMASAN",
+    "kode_lot": "KZW9TQ",
+    "nama_lot": "1 (Satu) Paket Aset Tetap Tidak Beroperasi (ATTB) PLTG #1 dan PLTG #3 Keramasan di Kota Palembang",
+    "nilai_limit": "5018000000",
+    "tanggal_lelang": "2026-12-08T14:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
+    "kode_lot": "DBQIWD",
+    "nama_lot": "1 bidang tanah dengan total luas 7440 m2 di Kab. Musi Rawas",
+    "nilai_limit": "236592000",
+    "tanggal_lelang": "2026-12-08T14:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
+    "kode_lot": "FGFJ0C",
+    "nama_lot": "1 bidang tanah dengan total luas 18500 m2 di Kab. Musi Rawas",
+    "nilai_limit": "444000000",
+    "tanggal_lelang": "2026-12-08T14:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
+    "kode_lot": "BJ0DZB",
+    "nama_lot": "1 bidang tanah dengan total luas 120 m2 berikut bangunan di Kab. Bungo",
+    "nilai_limit": "99200000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
     "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
+    "kode_lot": "EW2NPT",
+    "nama_lot": "1 bidang tanah dengan total luas 184 m2 berikut bangunan di Kab. Bungo",
+    "nilai_limit": "204600000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "DW1BVK",
+    "nama_lot": "1 bidang tanah dengan total luas 2054 m2 berikut bangunan di Kab. Bungo",
+    "nilai_limit": "262000000",
+    "tanggal_lelang": "2026-12-09T09:30:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "7FBVEM",
+    "nama_lot": "1 bidang tanah dengan total luas 48 m2 berikut bangunan di Kab. Tanjung Jabung Timur",
+    "nilai_limit": "56300000",
+    "tanggal_lelang": "2026-12-09T09:30:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "S71Y8H",
+    "nama_lot": "1 bidang tanah dengan total luas 18690 m2 di Kab. Tanjung Jabung Barat",
+    "nilai_limit": "159500000",
+    "tanggal_lelang": "2026-12-09T09:30:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "SCIAXE",
+    "nama_lot": "1 bidang tanah dengan total luas 14624 m2 di Kab. Tebo",
+    "nilai_limit": "76600000",
+    "tanggal_lelang": "2026-12-09T10:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "B3LFC8",
+    "nama_lot": "1 bidang tanah dengan total luas 20000 m2 di Kab. Tebo",
+    "nilai_limit": "104300000",
+    "tanggal_lelang": "2026-12-09T10:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "RCBBDF",
+    "nama_lot": "1 bidang tanah dengan total luas 10219 m2 di Kab. Muaro Jambi",
+    "nilai_limit": "2019800000",
+    "tanggal_lelang": "2026-12-09T10:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "Bank Artha Graha Internasional Tbk cabang Jambi",
+    "kode_lot": "ERVGSO",
+    "nama_lot": "1 bidang tanah dengan total luas 100 m2 berikut bangunan di Kab. Muaro Jambi",
+    "nilai_limit": "102000000",
+    "tanggal_lelang": "2026-12-09T10:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "BSQT6K",
+    "nama_lot": "2 bidang tanah dengan total luas 7565 m2 berikut bangunan di Kab. Batanghari",
+    "nilai_limit": "1648000000",
+    "tanggal_lelang": "2026-12-09T10:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "Bank Artha Graha Internasional Tbk cabang Jambi",
+    "kode_lot": "MLQJCE",
+    "nama_lot": "1 bidang tanah dengan total luas 104 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "108000000",
+    "tanggal_lelang": "2026-12-09T10:30:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "LA8MO1",
+    "nama_lot": "1 bidang tanah dengan total luas 12958 m2 berikut bangunan di Kab. Sarolangun",
+    "nilai_limit": "1151300000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "CT5XRE",
+    "nama_lot": "1 bidang tanah dengan total luas 49 m2 berikut bangunan di Kab. Tebo",
+    "nilai_limit": "457740000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "I2TGVR",
+    "nama_lot": "1 bidang tanah dengan total luas 750 m2 di Kab. Bungo",
+    "nilai_limit": "420000000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "PJE84W",
+    "nama_lot": "1 bidang tanah dengan total luas 137 m2 berikut bangunan di Kab. Bungo",
+    "nilai_limit": "541000000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "HEBQSF",
+    "nama_lot": "1 bidang tanah dengan total luas 143 m2 berikut bangunan di Kab. Merangin",
+    "nilai_limit": "130500000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Bangko",
+    "kode_lot": "NQGKRV",
+    "nama_lot": "1 bidang tanah dengan total luas 15080 m2 di Kab. Merangin",
+    "nilai_limit": "250000000",
+    "tanggal_lelang": "2026-12-09T13:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "BANK Perekonomian Rakyat Artha Prima Persada",
+    "kode_lot": "OZFF7Y",
+    "nama_lot": "1 bidang tanah dengan total luas 211 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "650000000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "6SRZNV",
+    "nama_lot": "1 bidang tanah dengan total luas 18590 m2 di Kab. Bungo",
+    "nilai_limit": "700200000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "TGGPLU",
+    "nama_lot": "1 bidang tanah dengan total luas 386 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "485100000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "XWO2UW",
+    "nama_lot": "1 bidang tanah dengan total luas 2866 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "377300000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "FJ3LNP",
+    "nama_lot": "1 bidang tanah dengan total luas 575 m2 berikut bangunan di Kab. Bungo",
+    "nilai_limit": "281400000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "UEDFJC",
+    "nama_lot": "1 bidang tanah dengan total luas 490 m2 di Kab. Bungo",
+    "nilai_limit": "109400000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "MN120C",
+    "nama_lot": "1 bidang tanah dengan total luas 769 m2 di Kab. Bungo",
+    "nilai_limit": "38800000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang Sriwijaya",
+    "kode_lot": "Y3BMLE",
+    "nama_lot": "1 bidang tanah dengan total luas 105 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "190000000",
+    "tanggal_lelang": "2026-12-09T09:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang A. Rivai",
+    "kode_lot": "XGGR3E",
+    "nama_lot": "2 bidang tanah dengan total luas 246 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "220000000",
+    "tanggal_lelang": "2026-12-09T09:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang A. Rivai",
+    "kode_lot": "NR0PLM",
+    "nama_lot": "1 bidang tanah dengan total luas 312 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "750000000",
+    "tanggal_lelang": "2026-12-09T09:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
+    "kode_lot": "2BOLJG",
+    "nama_lot": "1 bidang tanah dengan total luas 72 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "178000000",
+    "tanggal_lelang": "2026-12-09T09:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
+    "kode_lot": "TIC7W4",
+    "nama_lot": "1 bidang tanah dengan total luas 107 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "134340000",
+    "tanggal_lelang": "2026-12-09T09:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
+    "kode_lot": "PWOTN0",
+    "nama_lot": "1 bidang tanah dengan total luas 108 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "365000000",
+    "tanggal_lelang": "2026-12-09T09:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "BANK SAHABAT SAMPOERNA",
+    "kode_lot": "1XEHJK",
+    "nama_lot": "2 bidang tanah dengan total luas 984 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "3535200000",
+    "tanggal_lelang": "2026-12-09T09:45:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang A. Rivai",
+    "kode_lot": "1DY2VR",
+    "nama_lot": "1 bidang tanah dengan total luas 346 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "210000000",
+    "tanggal_lelang": "2026-12-09T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "UBSTMD",
+    "nama_lot": "1 bidang tanah dengan total luas 19814 m2 di Kab. Ogan Komering Ulu Timur",
+    "nilai_limit": "153000000",
+    "tanggal_lelang": "2026-12-09T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "BANK OCBC NISP",
+    "kode_lot": "ZSUVMX",
+    "nama_lot": "1 bidang tanah dengan total luas 104 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "539000000",
+    "tanggal_lelang": "2026-12-09T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "BANK OCBC NISP",
+    "kode_lot": "JIH0LR",
+    "nama_lot": "1 bidang tanah dengan total luas 105 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "577500000",
+    "tanggal_lelang": "2026-12-09T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "KO5LRK",
+    "nama_lot": "1 bidang tanah dengan total luas 9441 m2 di Kab. Ogan Komering Ulu Timur",
+    "nilai_limit": "74000000",
+    "tanggal_lelang": "2026-12-09T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
+    "kode_lot": "3AHHNM",
+    "nama_lot": "1 bidang tanah dengan total luas 1015 m2 berikut bangunan di Kab. Ogan Komering Ulu Timur",
+    "nilai_limit": "641000000",
+    "tanggal_lelang": "2026-12-09T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang A. Rivai",
+    "kode_lot": "O43EUW",
+    "nama_lot": "1 bidang tanah dengan total luas 128 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "70000000",
+    "tanggal_lelang": "2026-12-09T10:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Sekayu",
+    "kode_lot": "37VIK5",
+    "nama_lot": "1 bidang tanah dengan total luas 134 m2 berikut bangunan di Kab. Musi Banyuasin",
+    "nilai_limit": "600000000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank CIMB Niaga Tbk (SCR_Collection)",
+    "kode_lot": "B4SQ0J",
+    "nama_lot": "1 bidang tanah dengan total luas 90 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "672500000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Panin Tbk. KCU Palembang",
+    "kode_lot": "HLGDWO",
+    "nama_lot": "1 bidang tanah dengan total luas 290 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "379890000",
+    "tanggal_lelang": "2026-12-09T10:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT. Bank Panin Tbk. KCU Palembang",
+    "kode_lot": "UTRXFG",
+    "nama_lot": "1 bidang tanah dengan total luas 264 m2 berikut bangunan di Kab. Lahat",
+    "nilai_limit": "651800000",
+    "tanggal_lelang": "2026-12-09T10:05:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT. Bank Panin Tbk. KCU Palembang",
+    "kode_lot": "NEHXPU",
+    "nama_lot": "2 bidang tanah dengan total luas 111 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "1052000000",
+    "tanggal_lelang": "2026-12-09T09:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "UGVXCB",
+    "nama_lot": "2 bidang tanah dengan total luas 339 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "573450000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "JONFRM",
+    "nama_lot": "1 bidang tanah dengan total luas 119 m2 berikut bangunan di Kab. Sarolangun",
+    "nilai_limit": "95390000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "1BXGMQ",
+    "nama_lot": "1 bidang tanah dengan total luas 480 m2 berikut bangunan di Kab. Muaro Jambi",
+    "nilai_limit": "411350000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "CKFDID",
+    "nama_lot": "1 bidang tanah dengan total luas 610 m2 berikut bangunan di Kab. Muaro Jambi",
+    "nilai_limit": "77960000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "TCWMGZ",
+    "nama_lot": "1 bidang tanah dengan total luas 507 m2 berikut bangunan di Kab. Merangin",
+    "nilai_limit": "384100000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "QOYB1Q",
+    "nama_lot": "1 bidang tanah dengan total luas 284 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "166250000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "CODOVQ",
+    "nama_lot": "1 bidang tanah dengan total luas 141 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "230200000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "KDFMI2",
+    "nama_lot": "1 bidang tanah dengan total luas 106 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "248100000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "EGSKIO",
+    "nama_lot": "1 bidang tanah dengan total luas 352 m2 di Kab. Tanjung Jabung Barat",
+    "nilai_limit": "110900000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "OGXPK4",
+    "nama_lot": "2 bidang tanah dengan total luas 402 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "583875000",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "LFNH6A",
+    "nama_lot": "1 bidang tanah dengan total luas 1419 m2 berikut bangunan di Kab. Muaro Jambi",
+    "nilai_limit": "1492500000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "6YNGJB",
+    "nama_lot": "1 bidang tanah dengan total luas 1684 m2 berikut bangunan di Kab. Bungo",
+    "nilai_limit": "1932455000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "IPDJTU",
+    "nama_lot": "1 bidang tanah dengan total luas 421 m2 berikut bangunan di Kab. Muaro Jambi",
+    "nilai_limit": "307820000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "T3IRL1",
+    "nama_lot": "1 bidang tanah dengan total luas 108 m2 berikut bangunan di Kab. Merangin",
+    "nilai_limit": "83400000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "C2UJIK",
+    "nama_lot": "1 bidang tanah dengan total luas 235 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "352610000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "ZMEGDZ",
+    "nama_lot": "1 bidang tanah dengan total luas 417 m2 berikut bangunan di Kab. Muaro Jambi",
+    "nilai_limit": "91300000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "TJDUV7",
+    "nama_lot": "1 bidang tanah dengan total luas 140 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "426400000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "1ZAAJ3",
+    "nama_lot": "1 bidang tanah dengan total luas 188 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "286300000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "5VQMZS",
+    "nama_lot": "1 bidang tanah dengan total luas 85 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "116000000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "9BDXTM",
+    "nama_lot": "1 bidang tanah dengan total luas 135 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "246200000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "U7BLYP",
+    "nama_lot": "2 bidang tanah dengan total luas 244 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "540600000",
+    "tanggal_lelang": "2026-12-09T15:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "MBXDP7",
+    "nama_lot": "1 bidang tanah dengan total luas 526 m2 di Kota Jambi",
+    "nilai_limit": "201000000",
+    "tanggal_lelang": "2026-12-09T15:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "GEHADP",
+    "nama_lot": "1 bidang tanah dengan total luas 118 m2 berikut bangunan di Kab. Muaro Jambi",
+    "nilai_limit": "186330000",
+    "tanggal_lelang": "2026-12-09T15:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "EPYKG7",
+    "nama_lot": "1 bidang tanah dengan total luas 226 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "407100000",
+    "tanggal_lelang": "2026-12-09T15:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
+    "kode_lot": "OYFUEK",
+    "nama_lot": "1 bidang tanah dengan total luas 502 m2 berikut bangunan di Kota Jambi",
+    "nilai_limit": "1052137000",
+    "tanggal_lelang": "2026-12-09T15:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "LEMBAGA PEMASYARAKATAN KELAS IIA LAHAT",
+    "kode_lot": "72IJBH",
+    "nama_lot": "1 (satu) Paket Barang Inventaris Kantor berupa Borgol dalam Kondisi Rusak Berat dan apa adanya di Kab. Lahat",
+    "nilai_limit": "72500",
+    "tanggal_lelang": "2026-12-09T11:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "Satuan Kerja Balai Pelaksanaan Jalan Nasional Jambi",
+    "kode_lot": "ZKFKNL",
+    "nama_lot": "Sir-20 sebanyak 106.174 Kg dengan Kondisi Baik / Bagus di Kab. Banyuasin",
+    "nilai_limit": "3928438000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "YSFUXW",
+    "nama_lot": "Lot 5 Pemkab Belitung Timur Sepeda Motor HONDA/GL 160D 160 cc di Kab. Belitung Timur",
+    "nilai_limit": "3000000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "CMZLBD",
+    "nama_lot": "Lot 9 Pemkab Belitung Timur alat angkutan darat bermotor lainnya  lainnya (dst) APP KTM/TM 200 ZH MT 200 cc di Kab. Belitung Timur",
+    "nilai_limit": "2837000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "P1RCU6",
+    "nama_lot": "Lot 2. Pemkab Belitung Timur Mini Bus ( Penumpang 14 Orang Kebawah ) MITSUBISHI/MAVEN GLS 1468  cc di Kab. Belitung Timur",
+    "nilai_limit": "22634000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "O0THKQ",
+    "nama_lot": "Lot 7 Pemkab Belitung Timur Sepeda Motor HONDA/NF12A1CF M/T (Supra X PGM- Fi) 125 cc di Kab. Belitung Timur",
+    "nilai_limit": "3707000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "0BWOKS",
+    "nama_lot": "Lot 15. Pemkab Belitung Timur alat angkutan darat bermotor lainnya  lainnya (dst) APP KTM/TM 150 ZH MT 150 cc di Kab. Belitung Timur",
+    "nilai_limit": "2871000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "NDQP0X",
+    "nama_lot": "Lot 16. Pemkab Belitung Timur alat angkutan darat bermotor lainnya  lainnya (dst) APP KTM/TM 150 ZH MT 150 cc di Kab. Belitung Timur",
+    "nilai_limit": "2533000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "QMZ7SW",
+    "nama_lot": "Lot 8 Pemkab Belitung Timur kendaraan dinas bermotor perorangan  lainnya (dst) APP KTM/TM 150 ZH MT 150 cc di Kab. Belitung Timur",
+    "nilai_limit": "2533000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "ZFONZM",
+    "nama_lot": "Lot 10 Pemkab Belitung Timur alat angkutan darat bermotor lainnya  lainnya (dst) APP KTM/TM 150 ZH MT 150 cc di Kab. Belitung Timur",
+    "nilai_limit": "2521000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "YD2LI4",
+    "nama_lot": "Lot 12 Pemkab Belitung Timur Sepeda Motor APP KTM/TM 150 ZH MT 150 CC di Kab. Belitung Timur",
+    "nilai_limit": "2339000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "XZ3O1X",
+    "nama_lot": "Lot 1. Pemkab Belitung Timur, 1 (satu) unit Mitsubishi/Kuda VB5W GLX/Deluxe 1584 c di Kab. Belitung Timur",
+    "nilai_limit": "17368000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "3CT0JS",
+    "nama_lot": "Lot 3. Pemkab Belitung Timur Jeep NISSAN/TERRRANO S3  2389 cc di Kab. Belitung Timur",
+    "nilai_limit": "33096000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "NFRRS2",
+    "nama_lot": "Lot 11 Pemkab Belitung Timur alat angkutan darat bermotor lainnya  lainnya (dst) APP KTM/TM 150 ZH MT 150 cc di Kab. Belitung Timur",
+    "nilai_limit": "2503000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "7UDV5O",
+    "nama_lot": "Lot 14. Pemkab Belitung Timur kendaraan dinas bermotor perorangan  lainnya (dst) APP KTM/TM 150 ZH MT 150 cc di Kab. Belitung Timur",
+    "nilai_limit": "2533000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "SDWTZA",
+    "nama_lot": "Lot 6 Pemkab Belitung Timur Sepeda Motor HONDA/GL 160D 160 cc di Kab. Belitung Timur",
+    "nilai_limit": "3315000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "MHGTIN",
+    "nama_lot": "Lot 4 Pemkab Belitung Timur Sepeda Motor HONDA/GL 160 D 160 cc di Kab. Belitung Timur",
+    "nilai_limit": "2803000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH KABUPATEN BELITUNG TIMUR",
+    "kode_lot": "AHIH06",
+    "nama_lot": "Lot 13. Pemkab Belitung Timur alat angkutan darat bermotor lainnya  lainnya (dst) APP KTM/TM 150 ZH MT 150 cc di Kab. Belitung Timur",
+    "nilai_limit": "2871000",
+    "tanggal_lelang": "2026-12-09T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
+    "kode_lot": "PN6ZCW",
+    "nama_lot": "1 bidang tanah dengan total luas 91 m2 berikut bangunan di Kab. Muaro Jambi",
+    "nilai_limit": "57000000",
+    "tanggal_lelang": "2026-12-10T09:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Sungai Penuh",
+    "kode_lot": "03PHIW",
+    "nama_lot": "1 bidang tanah dengan total luas 10232 m2 berikut bangunan di Kab. Kerinci",
+    "nilai_limit": "5000000000",
+    "tanggal_lelang": "2026-12-10T10:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "BANK Perekonomian Rakyat Artha Prima Persada",
+    "kode_lot": "RPV5RZ",
+    "nama_lot": "1 bidang tanah dengan total luas 492 m2 berikut bangunan di Kab. Muaro Jambi",
+    "nilai_limit": "130000000",
+    "tanggal_lelang": "2026-12-10T11:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
+    "kode_lot": "NFWXMC",
+    "nama_lot": "1 bidang tanah dengan total luas 301 m2 berikut bangunan di Kab. Banyuasin",
+    "nilai_limit": "314000000",
+    "tanggal_lelang": "2026-12-10T09:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank CIMB Niaga Tbk (SCR_Collection)",
+    "kode_lot": "R6YCLE",
+    "nama_lot": "1 bidang tanah dengan total luas 109 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "211986350",
+    "tanggal_lelang": "2026-12-10T09:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang Sriwijaya",
+    "kode_lot": "3KNGMH",
+    "nama_lot": "1 bidang tanah dengan total luas 476 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "682500000",
+    "tanggal_lelang": "2026-12-10T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Tanjung Pandan",
+    "kode_lot": "CRYU5N",
+    "nama_lot": "1 bidang tanah dengan total luas 282 m2 berikut bangunan di Kab. Belitung Timur",
+    "nilai_limit": "2500000000",
+    "tanggal_lelang": "2026-12-10T10:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Tanjung Pandan",
+    "kode_lot": "ZSOALB",
+    "nama_lot": "1 bidang tanah dengan total luas 500 m2 berikut bangunan di Kab. Belitung Timur",
+    "nilai_limit": "350000000",
+    "tanggal_lelang": "2026-12-10T10:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY PALEMBANG",
+    "kode_lot": "KRJCPK",
+    "nama_lot": "1 bidang tanah dengan total luas 61 m2 berikut bangunan di Kab. Banyuasin",
+    "nilai_limit": "511460000",
+    "tanggal_lelang": "2026-12-10T09:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "KANWIL DJKN SUMATERA SELATAN, JAMBI DAN BABEL",
+    "kode_lot": "UWPIE2",
+    "nama_lot": "1 (satu) Paket Inventaris Kantor berupa peralatan dan mesin kondisi rusak berat di Kota Palembang",
+    "nilai_limit": "648600",
+    "tanggal_lelang": "2026-12-10T09:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY PALEMBANG",
+    "kode_lot": "YKV1IG",
+    "nama_lot": "1 bidang tanah dengan total luas 84 m2 berikut bangunan di Kab. Banyuasin",
+    "nilai_limit": "148700000",
+    "tanggal_lelang": "2026-12-10T09:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY PALEMBANG",
+    "kode_lot": "MPFUNU",
+    "nama_lot": "2 bidang tanah dengan total luas 370 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "1206400000",
+    "tanggal_lelang": "2026-12-10T09:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
+    "kode_lot": "CNDF4N",
+    "nama_lot": "1 bidang tanah dengan total luas 105 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "296000000",
+    "tanggal_lelang": "2026-12-10T09:15:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
+    "kode_lot": "BJH8DW",
+    "nama_lot": "1 bidang tanah dengan total luas 221 m2 berikut bangunan di Kab. Banyuasin",
+    "nilai_limit": "411000000",
+    "tanggal_lelang": "2026-12-10T09:15:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "BPJS Ketenagakerjaan Prabumulih Sudirman",
+    "kode_lot": "BXRFVA",
+    "nama_lot": "Satu Paket Barang Elektronik berupa 2 Unit Laptop dan 3 Unit Komputer All in one dalam Keadaan Usang di Kota Prabumulih",
+    "nilai_limit": "2684300",
+    "tanggal_lelang": "2026-12-10T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY PALEMBANG",
+    "kode_lot": "XN7OYR",
+    "nama_lot": "1 bidang tanah dengan total luas 103 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "260100000",
+    "tanggal_lelang": "2026-12-10T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY PALEMBANG",
+    "kode_lot": "OJ67U9",
+    "nama_lot": "1 bidang tanah dengan total luas 160 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "1108800000",
+    "tanggal_lelang": "2026-12-10T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY PALEMBANG",
+    "kode_lot": "GVKQBA",
+    "nama_lot": "1 bidang tanah dengan total luas 84 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "292600000",
+    "tanggal_lelang": "2026-12-10T10:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY PALEMBANG",
+    "kode_lot": "VS0OXL",
+    "nama_lot": "1 bidang tanah dengan total luas 300 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "841100000",
+    "tanggal_lelang": "2026-12-10T10:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "ASURANSI JIWA IFG",
+    "kode_lot": "2PBVUI",
+    "nama_lot": "1 bidang tanah dengan total luas 399 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "4793000000",
+    "tanggal_lelang": "2026-12-10T10:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "ASURANSI JIWA IFG",
+    "kode_lot": "ECXFQF",
+    "nama_lot": "1 bidang tanah dengan total luas 488 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "5260000000",
+    "tanggal_lelang": "2026-12-10T10:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "ASURANSI JIWA IFG",
+    "kode_lot": "PUQUMN",
+    "nama_lot": "1 bidang tanah dengan total luas 931 m2 di Kota Palembang",
+    "nilai_limit": "6453000000",
+    "tanggal_lelang": "2026-12-10T10:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "ASURANSI JIWA IFG",
+    "kode_lot": "XC1HMT",
+    "nama_lot": "2 bidang tanah dengan total luas 442 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "4748000000",
+    "tanggal_lelang": "2026-12-10T10:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "ASURANSI JIWA IFG",
+    "kode_lot": "AVW4HD",
+    "nama_lot": "1 bidang tanah dengan total luas 381 m2 di Kota Palembang",
+    "nilai_limit": "4039000000",
+    "tanggal_lelang": "2026-12-10T10:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "ASURANSI JIWA IFG",
+    "kode_lot": "BBUNY3",
+    "nama_lot": "1 bidang tanah dengan total luas 684 m2 di Kota Palembang",
+    "nilai_limit": "6977000000",
+    "tanggal_lelang": "2026-12-10T10:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Lubuk Linggau",
+    "kode_lot": "R8DZS4",
+    "nama_lot": "1 bidang tanah dengan total luas 792 m2 berikut bangunan di Kab. Musi Rawas",
+    "nilai_limit": "210000000",
+    "tanggal_lelang": "2026-12-10T10:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Lubuk Linggau",
+    "kode_lot": "ELTZY0",
+    "nama_lot": "1 bidang tanah dengan total luas 358 m2 berikut bangunan di Kab. Musi Rawas",
+    "nilai_limit": "100000000",
+    "tanggal_lelang": "2026-12-10T10:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PUSAT PENGELOLAAN BMN",
+    "kode_lot": "JG3RPO",
+    "nama_lot": "1 (satu) paket Limbah Padat atau Scrap eks Material Persediaan (MP) dan Scrap Non Aset pada Kontraktor Kontrak Kerja Sama (KKKS) PT Pertamina EP Field Pendopo dan KKKS PT Pertamina Hulu Energi Raja Tempirai di Kab. Penukal Abab Lematang Ilir",
+    "nilai_limit": "2917697000",
+    "tanggal_lelang": "2026-12-10T10:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PUSAT PENGELOLAAN BMN",
+    "kode_lot": "JVKAX8",
+    "nama_lot": "1 (satu) paket Limbah Padat/Scrap eks Material Persediaan (MP) pada Kontraktor Kontrak Kerja Sama PT Pertamina EP Field Adera di Kab. Penukal Abab Lematang Ilir",
+    "nilai_limit": "2576486000",
+    "tanggal_lelang": "2026-12-10T10:10:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "C3SCPV",
+    "nama_lot": "1 bidang tanah dengan total luas 150 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "112450000",
+    "tanggal_lelang": "2026-12-10T10:30:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "SIBFTE",
+    "nama_lot": "1 bidang tanah dengan total luas 112 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "118500000",
+    "tanggal_lelang": "2026-12-10T11:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "ODM9CS",
+    "nama_lot": "1 bidang tanah dengan total luas 335 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "307500000",
+    "tanggal_lelang": "2026-12-10T11:30:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "HD9YHR",
+    "nama_lot": "1 bidang tanah dengan total luas 110 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "129600000",
+    "tanggal_lelang": "2026-12-10T12:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "UID4GO",
+    "nama_lot": "1 bidang tanah dengan total luas 104 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "135500000",
+    "tanggal_lelang": "2026-12-10T13:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "R0WUEP",
+    "nama_lot": "1 bidang tanah dengan total luas 92 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "125000000",
+    "tanggal_lelang": "2026-12-10T13:30:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "XGCNOF",
+    "nama_lot": "1 bidang tanah dengan total luas 98 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "114400000",
+    "tanggal_lelang": "2026-12-10T14:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "4JS98G",
+    "nama_lot": "1 bidang tanah dengan total luas 150 m2 berikut bangunan di Kab. Musi Rawas",
+    "nilai_limit": "121300000",
+    "tanggal_lelang": "2026-12-10T14:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "EWUYVG",
+    "nama_lot": "1 bidang tanah dengan total luas 150 m2 berikut bangunan di Kab. Musi Rawas",
+    "nilai_limit": "168050000",
+    "tanggal_lelang": "2026-12-10T14:05:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "NTWEZR",
+    "nama_lot": "1 bidang tanah dengan total luas 112 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "144400000",
+    "tanggal_lelang": "2026-12-10T14:10:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "L6OQK1",
+    "nama_lot": "1 bidang tanah dengan total luas 98 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "98600000",
+    "tanggal_lelang": "2026-12-10T14:15:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "B4HD2T",
+    "nama_lot": "1 bidang tanah dengan total luas 112 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "53300000",
+    "tanggal_lelang": "2026-12-10T14:20:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "MOLP0Q",
+    "nama_lot": "1 bidang tanah dengan total luas 98 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "160600000",
+    "tanggal_lelang": "2026-12-10T14:25:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "ZYS0XB",
+    "nama_lot": "1 bidang tanah dengan total luas 98 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "136200000",
+    "tanggal_lelang": "2026-12-10T14:30:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "0UGGWI",
+    "nama_lot": "1 bidang tanah dengan total luas 77 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "112100000",
+    "tanggal_lelang": "2026-12-10T14:30:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "AY8OD5",
+    "nama_lot": "1 bidang tanah dengan total luas 108 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "104000000",
+    "tanggal_lelang": "2026-12-10T14:35:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "9WCLIU",
+    "nama_lot": "1 bidang tanah dengan total luas 354 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "244200000",
+    "tanggal_lelang": "2026-12-10T14:40:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "D5ZPNY",
+    "nama_lot": "1 bidang tanah dengan total luas 98 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "114350000",
+    "tanggal_lelang": "2026-12-10T14:45:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "ZRCQIL",
+    "nama_lot": "1 bidang tanah dengan total luas 112 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "114600000",
+    "tanggal_lelang": "2026-12-10T14:50:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "FOWBS4",
+    "nama_lot": "1 bidang tanah dengan total luas 98 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "113450000",
+    "tanggal_lelang": "2026-12-10T14:55:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "3JKELV",
+    "nama_lot": "1 bidang tanah dengan total luas 77 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "128500000",
+    "tanggal_lelang": "2026-12-10T15:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "SWJU7R",
+    "nama_lot": "1 bidang tanah dengan total luas 112 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "110200000",
+    "tanggal_lelang": "2026-12-10T15:00:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "TNYEFI",
+    "nama_lot": "1 bidang tanah dengan total luas 98 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "97850000",
+    "tanggal_lelang": "2026-12-10T15:05:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY BENGKULU",
+    "kode_lot": "RNS0TR",
+    "nama_lot": "1 bidang tanah dengan total luas 112 m2 berikut bangunan di Kota Lubuk Linggau",
+    "nilai_limit": "118500000",
+    "tanggal_lelang": "2026-12-10T15:30:00+07:00",
+    "kpknl": "KPKNL Lahat"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Tanjung Pandan",
+    "kode_lot": "IEK3KY",
+    "nama_lot": "1 bidang tanah dengan total luas 337 m2 berikut bangunan di Kab. Belitung",
+    "nilai_limit": "500000000",
+    "tanggal_lelang": "2026-12-10T10:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "STASIUN METEOROLOGI DEPATI AMIR",
+    "kode_lot": "RUWFZP",
+    "nama_lot": ": 1 (satu) paket Peralatan dan Mesin yang terdiri dari Stationary Generating Set, Stationary Water Pump, Tool Kit Set, Sunshine Recorder, dan lain-lain, dalam kondisi rusak berat Alamat : Komplek BMKG Jalan Bandar Udara Lama Depati Amir Pangkalpinang di Kab. Bangka Tengah",
+    "nilai_limit": "1113000",
+    "tanggal_lelang": "2026-12-10T10:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PENGADILAN NEGERI TANJUNG PANDAN",
+    "kode_lot": "L1IGBJ",
+    "nama_lot": "2 kendaraan bermotor di Kab. Belitung",
+    "nilai_limit": "3800000",
+    "tanggal_lelang": "2026-12-10T14:00:00+07:00",
+    "kpknl": "KPKNL Pangkalpinang"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
+    "kode_lot": "PSJCNE",
+    "nama_lot": "1 bidang tanah dengan total luas 92 m2 berikut bangunan di Kab. Muaro Jambi",
+    "nilai_limit": "52000000",
+    "tanggal_lelang": "2026-12-11T09:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
+    "kode_lot": "OH3JAK",
+    "nama_lot": "1 bidang tanah dengan total luas 1222 m2 berikut bangunan di Kab. Tebo",
+    "nilai_limit": "133000000",
+    "tanggal_lelang": "2026-12-11T09:30:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
+    "kode_lot": "WASTKO",
+    "nama_lot": "1 bidang tanah dengan total luas 719 m2 berikut bangunan di Kab. Bungo",
+    "nilai_limit": "235000000",
+    "tanggal_lelang": "2026-12-11T09:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
+    "kode_lot": "SAVX0N",
+    "nama_lot": "1 bidang tanah dengan total luas 108 m2 berikut bangunan di Kab. Bungo",
+    "nilai_limit": "60000000",
+    "tanggal_lelang": "2026-12-11T09:30:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "KPU KABUPATEN BUNGO",
+    "kode_lot": "MST9JX",
+    "nama_lot": "1 (satu) paket BMN berupa inventaris, peralatan dan mesin yang terdiri atas 2 Unit Laptop, 2 Unit Printer, 2 Unit PC dalam kondisi rusak berat/apa adanya. di Kab. Bungo",
+    "nilai_limit": "150000",
+    "tanggal_lelang": "2026-12-11T14:00:00+07:00",
+    "kpknl": "KPKNL Jambi"
+  },
+  {
+    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Kayu Agung",
+    "kode_lot": "HJANP7",
+    "nama_lot": "1 bidang tanah dengan total luas 833 m2 berikut bangunan di Kab. Ogan Ilir",
+    "nilai_limit": "2210000000",
+    "tanggal_lelang": "2026-12-11T09:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT BCA, Tbk - Kanwil VI Palembang",
+    "kode_lot": "6TXQHA",
+    "nama_lot": "1 bidang tanah dengan total luas 293 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "1002580000",
+    "tanggal_lelang": "2026-12-11T09:00:00+07:00",
+    "kpknl": "KPKNL Palembang"
+  },
+  {
+    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
+    "kode_lot": "HRV2XW",
+    "nama_lot": "1 bidang tanah dengan total luas 96 m2 berikut bangunan di Kota Palembang",
+    "nilai_limit": "137000000",
+    "tanggal_lelang": "2026-12-11T09:30:00+07:00",
+    "kpknl": "KPKNL Palembang"
   },
   {
     "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Muara Bungo",
-    "kode_lot": "35FYRC",
-    "nama_lot": "1 bidang tanah dengan total luas 38984 m2 di Kab. Bungo",
-    "nilai_limit": "270000000",
-    "tanggal_lelang": "2026-12-03T09:00:00+07:00",
+    "kode_lot": "BYVL9P",
+    "nama_lot": "1 bidang tanah dengan total luas 180 m2 berikut bangunan di Kab. Bungo",
+    "nilai_limit": "130250000",
+    "tanggal_lelang": "2026-12-11T09:00:00+07:00",
     "kpknl": "KPKNL Jambi"
   },
   {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Sungai Penuh",
-    "kode_lot": "LCTAW3",
-    "nama_lot": "1 bidang tanah dengan total luas 75 m2 berikut bangunan di Kota Sungai Penuh",
-    "nilai_limit": "552244680",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Rimbo Bujang",
-    "kode_lot": "CMLEPQ",
-    "nama_lot": "1 bidang tanah dengan total luas 3388 m2 berikut bangunan di Kab. Tebo",
-    "nilai_limit": "950000000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "GFPYWO",
-    "nama_lot": "1 bidang tanah dengan total luas 107 m2 berikut bangunan di Kab. Sarolangun",
-    "nilai_limit": "110000000",
-    "tanggal_lelang": "2026-12-03T11:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "ZXPSPK",
-    "nama_lot": "1 bidang tanah dengan total luas 108 m2 berikut bangunan di Kab. Sarolangun",
-    "nilai_limit": "110100000",
-    "tanggal_lelang": "2026-12-03T11:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "1YURLA",
-    "nama_lot": "1 bidang tanah dengan total luas 107 m2 berikut bangunan di Kab. Sarolangun",
-    "nilai_limit": "110000000",
-    "tanggal_lelang": "2026-12-03T11:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Sungai Penuh",
-    "kode_lot": "D0IPGR",
-    "nama_lot": "1 bidang tanah dengan total luas 103 m2 berikut bangunan di Kota Sungai Penuh",
-    "nilai_limit": "200000000",
-    "tanggal_lelang": "2026-12-03T14:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Sungai Penuh",
-    "kode_lot": "UEIJXM",
-    "nama_lot": "1 bidang tanah dengan total luas 402 m2 berikut bangunan di Kota Sungai Penuh",
-    "nilai_limit": "750000000",
-    "tanggal_lelang": "2026-12-03T14:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "IPGQ5U",
-    "nama_lot": "1 bidang tanah dengan total luas 175 m2 di Kab. Merangin",
-    "nilai_limit": "47700000",
-    "tanggal_lelang": "2026-12-03T16:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "JSVREE",
-    "nama_lot": "1 bidang tanah dengan total luas 176 m2 berikut bangunan di Kab. Bungo",
-    "nilai_limit": "347000000",
-    "tanggal_lelang": "2026-12-03T16:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "PRO2EY",
-    "nama_lot": "1 bidang tanah dengan total luas 370 m2 berikut bangunan di Kab. Bungo",
-    "nilai_limit": "322000000",
-    "tanggal_lelang": "2026-12-03T16:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "VV5HMA",
-    "nama_lot": "1 bidang tanah dengan total luas 2882 m2 berikut bangunan di Kab. Bungo",
-    "nilai_limit": "1512000000",
-    "tanggal_lelang": "2026-12-03T16:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Tabungan Negara (Persero) Tbk - Kantor Wilayah Sumatera 2",
-    "kode_lot": "RHNEY5",
-    "nama_lot": "1 bidang tanah dengan total luas 137 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "242800000",
-    "tanggal_lelang": "2026-12-03T08:30:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Tabungan Negara (Persero) Tbk - Kantor Wilayah Sumatera 2",
-    "kode_lot": "RMYYDA",
-    "nama_lot": "1 bidang tanah dengan total luas 96 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "302700000",
-    "tanggal_lelang": "2026-12-03T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Baturaja",
-    "kode_lot": "DZY45J",
-    "nama_lot": "1 bidang tanah dengan total luas 430 m2 berikut bangunan di Kab. Ogan Komering Ulu Timur",
-    "nilai_limit": "350000000",
-    "tanggal_lelang": "2026-12-03T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "K4WCZP",
-    "nama_lot": "1 bidang tanah dengan total luas 96 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "103000000",
-    "tanggal_lelang": "2026-12-03T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Baturaja",
-    "kode_lot": "41NLBF",
-    "nama_lot": "1 bidang tanah dengan total luas 5036 m2 berikut bangunan di Kab. Ogan Komering Ulu Timur",
-    "nilai_limit": "250000000",
-    "tanggal_lelang": "2026-12-03T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Baturaja",
-    "kode_lot": "XLYWNV",
-    "nama_lot": "1 bidang tanah dengan total luas 751 m2 berikut bangunan di Kab. Ogan Komering Ulu Timur",
-    "nilai_limit": "475000000",
-    "tanggal_lelang": "2026-12-03T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Baturaja",
-    "kode_lot": "7GEPOJ",
-    "nama_lot": "1 bidang tanah dengan total luas 305 m2 berikut bangunan di Kab. Ogan Komering Ulu Timur",
-    "nilai_limit": "135000000",
-    "tanggal_lelang": "2026-12-03T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "YHTIAF",
-    "nama_lot": "1 bidang tanah dengan total luas 272 m2 berikut bangunan di Kab. Banyuasin",
-    "nilai_limit": "350000000",
-    "tanggal_lelang": "2026-12-03T09:30:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "BANK PANIN DUBAI SYARIAH",
-    "kode_lot": "KU5RJK",
-    "nama_lot": "6 bidang tanah dengan total luas 848 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "5804000000",
-    "tanggal_lelang": "2026-12-03T09:45:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "BANK PANIN DUBAI SYARIAH",
-    "kode_lot": "CKN3SB",
-    "nama_lot": "1 bidang tanah dengan total luas 4680 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "20551984000",
-    "tanggal_lelang": "2026-12-03T09:45:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang Sriwijaya",
-    "kode_lot": "ZK85XE",
-    "nama_lot": "1 bidang tanah dengan total luas 122 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "650000000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang Sriwijaya",
-    "kode_lot": "RX8T5V",
-    "nama_lot": "1 bidang tanah dengan total luas 147 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "750000000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Negara Indonesia (Persero) Tbk. Divisi Retail Collection & Recovery Region 03",
-    "kode_lot": "GNJ17Q",
-    "nama_lot": "1 bidang tanah dengan total luas 2653 m2 berikut bangunan di Kab. Ogan Komering Ilir",
-    "nilai_limit": "1423500000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang Sriwijaya",
-    "kode_lot": "J9UUJ6",
-    "nama_lot": "1 bidang tanah dengan total luas 92 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "700000000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia (Persero), Tbk, Kantor Cabang Palembang Sriwijaya",
-    "kode_lot": "KEF8GL",
-    "nama_lot": "1 bidang tanah dengan total luas 145 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "750000000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "4J5EYB",
-    "nama_lot": "1 bidang tanah dengan total luas 96 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "151000000",
-    "tanggal_lelang": "2026-12-03T10:30:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Tabungan Negara (Persero) Tbk - Kantor Wilayah Sumatera 2",
-    "kode_lot": "SZVO69",
-    "nama_lot": "1 bidang tanah dengan total luas 86 m2 berikut bangunan di Kab. Banyuasin",
-    "nilai_limit": "86532000",
-    "tanggal_lelang": "2026-12-03T11:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "KPP PRATAMA PALEMBANG ILIR BARAT",
-    "kode_lot": "IOL5TS",
-    "nama_lot": "1 bidang tanah dengan total luas 140 m2 di Kota Palembang",
-    "nilai_limit": "191896600",
-    "tanggal_lelang": "2026-12-03T14:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "KPP PRATAMA PALEMBANG ILIR BARAT",
-    "kode_lot": "QRX7CB",
-    "nama_lot": "1 bidang tanah dengan total luas 140 m2 di Kota Palembang",
-    "nilai_limit": "181081600",
-    "tanggal_lelang": "2026-12-03T14:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "USP7UG",
-    "nama_lot": "1 bidang tanah dengan total luas 1209 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "617717000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "BANK SUMSEL BABEL CABANG PAGARALAM",
-    "kode_lot": "QPHNYC",
-    "nama_lot": "1 bidang tanah dengan total luas 188 m2 berikut bangunan di Kota Lubuk Linggau",
-    "nilai_limit": "750000000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "LPIRBS",
-    "nama_lot": "1 bidang tanah dengan total luas 10273 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "441295000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "URGVW2",
-    "nama_lot": "1 bidang tanah dengan total luas 629 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "321717000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "2R49OO",
-    "nama_lot": "1 bidang tanah dengan total luas 1386 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "1698000000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "WELQNC",
-    "nama_lot": "1 bidang tanah dengan total luas 1617 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "557233000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "VIER2I",
-    "nama_lot": "1 bidang tanah dengan total luas 990 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "1144000000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "UQHNVM",
-    "nama_lot": "1 bidang tanah dengan total luas 297 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "647233000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "UGXVD9",
-    "nama_lot": "1 bidang tanah dengan total luas 182 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "480961000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "CIN8BK",
-    "nama_lot": "1 bidang tanah dengan total luas 214 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "553922000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "ZXXC0R",
-    "nama_lot": "1 bidang tanah dengan total luas 1290 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "2815000000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "NBE0PV",
-    "nama_lot": "1 bidang tanah dengan total luas 1345 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "1435000000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "ZT0VGQ",
-    "nama_lot": "1 bidang tanah dengan total luas 627 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "812558000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "G9L7VU",
-    "nama_lot": "1 bidang tanah dengan total luas 367 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "1037000000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "Seksi Piutang Negara KPKNL Lahat",
-    "kode_lot": "KTU8IE",
-    "nama_lot": "1 bidang tanah dengan total luas 1614 m2 berikut bangunan di Kab. Musi Rawas",
-    "nilai_limit": "395115000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT PERMODALAN NASIONAL MADANI (PERSERO) Cabang Palembang",
-    "kode_lot": "GSQ5MU",
-    "nama_lot": "1 bidang tanah dengan total luas 94 m2 berikut bangunan di Kab. Lahat",
-    "nilai_limit": "71000000",
-    "tanggal_lelang": "2026-12-03T11:00:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "PT PERMODALAN NASIONAL MADANI (PERSERO) Cabang Palembang",
-    "kode_lot": "9QLPUV",
-    "nama_lot": "1 bidang tanah dengan total luas 174 m2 berikut bangunan di Kab. Lahat",
-    "nilai_limit": "105000000",
-    "tanggal_lelang": "2026-12-03T11:05:00+07:00",
-    "kpknl": "KPKNL Lahat"
-  },
-  {
-    "pemohon": "KPU KAB. BANYUASIN",
-    "kode_lot": "IY9MOZ",
-    "nama_lot": "1 Paket barang inventaris dalam keadaan rusak berat di Kab. Banyuasin",
-    "nilai_limit": "1972500",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PENGADILAN NEGERI JAMBI",
-    "kode_lot": "0VKLRW",
-    "nama_lot": "1 bidang tanah dengan total luas 38958 m2 di Kota Jambi",
-    "nilai_limit": "6291717000",
-    "tanggal_lelang": "2026-12-03T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "TRW6CZ",
-    "nama_lot": "1 bidang tanah dengan total luas 492 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "471000000",
-    "tanggal_lelang": "2026-12-03T11:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "U2URCF",
-    "nama_lot": "1 bidang tanah dengan total luas 1685 m2 di Kab. Musi Banyuasin",
-    "nilai_limit": "189600000",
-    "tanggal_lelang": "2026-12-03T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero) Tbk - Regional Special Asset Management Region II",
-    "kode_lot": "EZLRCP",
-    "nama_lot": "1 bidang tanah dengan total luas 1029 m2 berikut bangunan di Kab. Musi Banyuasin",
-    "nilai_limit": "398100000",
-    "tanggal_lelang": "2026-12-03T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "KXR7CA",
-    "nama_lot": "1 bidang tanah dengan total luas 72 m2 berikut bangunan di Kab. Banyuasin",
-    "nilai_limit": "233000000",
-    "tanggal_lelang": "2026-12-03T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Tabungan Negara (Persero) Tbk - Kantor Wilayah Sumatera 2",
-    "kode_lot": "BLQWKV",
-    "nama_lot": "1 bidang tanah dengan total luas 105 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "295000000",
-    "tanggal_lelang": "2026-12-03T09:15:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
-    "kode_lot": "LKH3K1",
-    "nama_lot": "1 bidang tanah dengan total luas 154 m2 berikut bangunan di Kab. Muaro Jambi",
-    "nilai_limit": "134500000",
-    "tanggal_lelang": "2026-12-04T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
-    "kode_lot": "KHPZRQ",
-    "nama_lot": "1 bidang tanah dengan total luas 193 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "249400000",
-    "tanggal_lelang": "2026-12-04T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "69ZA4I",
-    "nama_lot": "1 bidang tanah dengan total luas 91 m2 berikut bangunan di Kab. Muaro Jambi",
-    "nilai_limit": "55000000",
-    "tanggal_lelang": "2026-12-04T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
-    "kode_lot": "EBUKVD",
-    "nama_lot": "1 bidang tanah dengan total luas 219 m2 berikut bangunan di Kab. Tanjung Jabung Barat",
-    "nilai_limit": "206930000",
-    "tanggal_lelang": "2026-12-04T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
-    "kode_lot": "BNJFXY",
-    "nama_lot": "1 bidang tanah dengan total luas 3594 m2 berikut bangunan di Kab. Muaro Jambi",
-    "nilai_limit": "360990000",
-    "tanggal_lelang": "2026-12-04T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT BANK SYARIAH INDONESIA (PERSERO) TBK, AREA COLLECTION & RECOVERY JAMBI",
-    "kode_lot": "LVIFO6",
-    "nama_lot": "1 bidang tanah dengan total luas 320 m2 berikut bangunan di Kab. Tanjung Jabung Barat",
-    "nilai_limit": "140400000",
-    "tanggal_lelang": "2026-12-04T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "BANK MUAMALAT INDONESIA",
-    "kode_lot": "RQ21EN",
-    "nama_lot": "1 bidang tanah dengan total luas 153 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "222460000",
-    "tanggal_lelang": "2026-12-04T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Abunjani Sipin",
-    "kode_lot": "0UOY8L",
-    "nama_lot": "1 bidang tanah dengan total luas 515 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "120000000",
-    "tanggal_lelang": "2026-12-04T10:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "KEJAKSAAN NEGERI BANDAR LAMPUNG",
-    "kode_lot": "DIEILQ",
-    "nama_lot": "1 bidang tanah dengan total luas 105 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "544084000",
-    "tanggal_lelang": "2026-12-04T08:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "KPP PRATAMA MUARA BUNGO",
-    "kode_lot": "ISNOBU",
-    "nama_lot": "1 (satu) paket Barang Milik Negara berupa 83 unit barang inventaris, peralatan dan mesin dalam kondisi rusak berat / apa adanya di Kab. Bungo",
-    "nilai_limit": "1433100",
-    "tanggal_lelang": "2026-12-04T08:30:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT. Bank Rakyat Indonesia Persero,Tbk Kantor Cabang Abunjani Sipin",
-    "kode_lot": "QVEUMA",
-    "nama_lot": "1 bidang tanah dengan total luas 829 m2 berikut bangunan di Kota Jambi",
-    "nilai_limit": "200000000",
-    "tanggal_lelang": "2026-12-04T09:00:00+07:00",
-    "kpknl": "KPKNL Jambi"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "JVHD2C",
-    "nama_lot": "1 bidang tanah dengan total luas 84 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "224000000",
-    "tanggal_lelang": "2026-12-04T09:00:00+07:00",
-    "kpknl": "KPKNL Palembang"
-  },
-  {
-    "pemohon": "PT Bank Mandiri (Persero), Tbk - Retail Asset Management II / Sumatera 2",
-    "kode_lot": "HQ36BZ",
-    "nama_lot": "1 bidang tanah dengan total luas 114 m2 berikut bangunan di Kota Palembang",
-    "nilai_limit": "480000000",
-    "tanggal_lelang": "2026-12-04T09:00:00+07:00",
+    "pemohon": "KANTOR PENCARIAN DAN PERTOLONGAN PALEMBANG",
+    "kode_lot": "LXGCNZ",
+    "nama_lot": "1 Paket Inventarisasi Kantor dalam Kondisi Rusak Berat di Kota Palembang",
+    "nilai_limit": "1041460",
+    "tanggal_lelang": "2026-12-11T08:00:00+07:00",
     "kpknl": "KPKNL Palembang"
   }
 ]
